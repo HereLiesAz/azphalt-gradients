@@ -1,0 +1,17 @@
+{
+  "name": "azphalt-generator-gradient",
+  "version": "1.0.0",
+  "description": "Azphalt Generator: Gradient",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js",
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@azphalt/azp": "^0.1.0",
+    "@azphalt/azdk": "^0.1.0"
+  },
+  "devDependencies": {
+    "@azphalt/runtime-reference": "^0.1.0"
+  }
+}
