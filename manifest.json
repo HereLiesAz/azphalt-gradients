@@ -1,6 +1,6 @@
 {
   "azphalt": "0.1",
-  "id": "com.hereliesaz.generator.gradient",
+  "id": "com.hereliesaz.azphalt.gradients",
   "name": "Gradient",
   "version": "1.0.0",
   "author": "Your Name",
@@ -17,7 +17,7 @@
   "contributes": {
     "generators": [
       {
-        "id": "gradient",
+        "id": "com.hereliesaz.azphalt.gradients",
         "name": "Gradient",
         "entry": "generator"
       }
